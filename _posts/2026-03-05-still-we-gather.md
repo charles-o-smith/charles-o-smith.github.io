@@ -5,7 +5,7 @@ thumb: "/thumbs/thumb_budding_abolitionist.jpg"
 thumb-alt: "A serene pink bear hugging a non-compliant robot a little too tightly. The mesasge 'Abolish ICE' is hidden in the floral wallpaper."
 ---
 
-My piece Budding Abolitionist showed at Rosebud Gallery as part of the Still We Gather show from March 5th to 27th 2026.
+My piece "Budding Abolitionist" is showing at Rosebud Gallery as part of the Still We Gather show from March 5th to 27th, 2026.
 
 The American myth of belonging, that everyone is welcome here, has fallen apart with rise of Christian nationalism. As an artist who is both fascinated by fairy tales and horrified by the very real terror inflicted on immigrant children in the US, I created “Budding Abolitionist." The children's book illustration style disguises a hidden message much like those often found in fairy tales.
 
